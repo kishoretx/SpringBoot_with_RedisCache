@@ -5,7 +5,8 @@
       "Bash(ls:*)",
       "Bash(xargs wc:*)",
       "Bash(mvn spring-boot:run -q)",
-      "Bash(find src:*)"
+      "Bash(find src:*)",
+      "Bash(netstat -ano)"
     ]
   }
 }
