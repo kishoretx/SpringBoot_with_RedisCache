@@ -1,0 +1,49 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+logs/
+
+# Test reports
+/surefire-reports/
+/failsafe-reports/
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+.apt_generated/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Other
+README.md
+docker-compose.yml
+Dockerfile

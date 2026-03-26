@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn clean:*)",
+      "Bash(ls:*)",
+      "Bash(xargs wc:*)",
+      "Bash(mvn spring-boot:run -q)",
+      "Bash(find src:*)"
+    ]
+  }
+}
